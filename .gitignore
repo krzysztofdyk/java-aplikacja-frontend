@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+!.env.example
+
+# Portable Node.js, secrets, logs and the copy of the backend made by start-app.ps1
+.tools/
+.local/
+
+.idea/
+.vscode/
+*.log
